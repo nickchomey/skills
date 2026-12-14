@@ -22,12 +22,13 @@
     {
       "name": "our-conventions",
       "source": "./",
-      "description": "Fork-carried workflow skills: Jujutsu discipline plus trunk-merge and rebase-onto-upstream flows.",
+      "description": "Fork-carried workflow skills: Jujutsu discipline, trunk-merge and rebase-onto-upstream flows, and browser-walk exploratory testing.",
       "category": "engineering",
       "skills": [
         "./skills/engineering/jujutsu",
         "./skills/engineering/merge-trunk-into-branch",
         "./skills/engineering/rebase-onto-upstream",
+        "./skills/engineering/browser-walk",
         "./skills/productivity/brainstorm"
       ]
     }

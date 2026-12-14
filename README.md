@@ -242,11 +242,12 @@ Skills I use daily for code work.
 
 ### Our conventions (fork)
 
-Fork-carried skills, installed from this repo's `our-conventions` marketplace group rather than the upstream plugin. Three assume a Jujutsu repository; brainstorm is harness-neutral.
+Fork-carried skills, installed from this repo's `our-conventions` marketplace group rather than the upstream plugin. Three assume a Jujutsu repository; brainstorm and browser-walk are harness-neutral.
 
 - **[jujutsu](./skills/engineering/jujutsu/SKILL.md)**: Drive Jujutsu instead of git: revision selection, splits, evidence-preserving merges, bookmarks, recovery, and workspace and Git worktree interop.
 - **[merge-trunk-into-branch](./skills/engineering/merge-trunk-into-branch/SKILL.md)**: Merge trunk into a PR branch in a jj repo and prove no change was dropped on either side.
 - **[rebase-onto-upstream](./skills/engineering/rebase-onto-upstream/SKILL.md)**: Port a jj patch chain onto a newer upstream release with an auditable conflict record.
+- **[browser-walk](./skills/engineering/browser-walk/SKILL.md)**: Walk a built web app in a real persistent Chrome session: named user paths by visible labels, mid-session resizes, every capture viewed, findings reported without fixes.
 - **[brainstorm](./skills/productivity/brainstorm/SKILL.md)**: Weigh the ways forward without deciding: collaborative brainstorming for foggy directions.
 
 ### Productivity
@@ -268,9 +269,10 @@ General workflow tools, not code-specific.
 
 ### Our conventions (fork)
 
-Fork-carried skills, installed from this repo's `our-conventions` marketplace group rather than the upstream plugin. Three assume a Jujutsu repository; brainstorm is harness-neutral.
+Fork-carried skills, installed from this repo's `our-conventions` marketplace group rather than the upstream plugin. Three assume a Jujutsu repository; brainstorm and browser-walk are harness-neutral.
 
 - **[jujutsu](./skills/engineering/jujutsu/SKILL.md)**: Drive Jujutsu instead of git: revision selection, splits, evidence-preserving merges, bookmarks, recovery, and workspace and Git worktree interop.
 - **[merge-trunk-into-branch](./skills/engineering/merge-trunk-into-branch/SKILL.md)**: Merge trunk into a PR branch in a jj repo and prove no change was dropped on either side.
 - **[rebase-onto-upstream](./skills/engineering/rebase-onto-upstream/SKILL.md)**: Port a jj patch chain onto a newer upstream release with an auditable conflict record.
+- **[browser-walk](./skills/engineering/browser-walk/SKILL.md)**: Walk a built web app in a real persistent Chrome session: named user paths by visible labels, mid-session resizes, every capture viewed, findings reported without fixes.
 - **[brainstorm](./skills/productivity/brainstorm/SKILL.md)**: Weigh the ways forward without deciding: collaborative brainstorming for foggy directions.

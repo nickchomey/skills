@@ -35,3 +35,4 @@ Model- or user-reachable (rich trigger phrasing so the model can reach for them)
 - **[jujutsu](./jujutsu/SKILL.md)**: Drive Jujutsu instead of git: revision selection, splits, evidence-preserving merges, bookmarks, recovery, and workspace and Git worktree interop.
 - **[merge-trunk-into-branch](./merge-trunk-into-branch/SKILL.md)**: Merge trunk into a PR branch in a jj repo and prove no change was dropped on either side.
 - **[rebase-onto-upstream](./rebase-onto-upstream/SKILL.md)**: Port a jj patch chain onto a newer upstream release with an auditable conflict record.
+- **[browser-walk](./browser-walk/SKILL.md)**: Walk a built web app in a real persistent Chrome session along named user paths: mid-session resizes, every capture viewed, findings classified against each path's Oracle and reported without fixes.
