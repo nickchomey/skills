@@ -1,0 +1,3 @@
+interface:
+  display_name: "Browser Walk"
+  short_description: "Explore a built app in persistent Chrome and report findings"
