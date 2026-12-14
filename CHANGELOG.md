@@ -1,5 +1,33 @@
 # mattpocock-skills
 
+## 1.4.0
+
+### Minor Changes
+
+- [`f354ae2`](https://github.com/mattpocock/skills/commit/f354ae246f3b65e3cf8d441eef7e26b59e35852a) Thanks [@nickchomey](https://github.com/nickchomey)! - Add `browser-walk`: a model-invoked skill for walking a built web app in a real persistent Chrome session along named user paths, resizing mid-session, viewing every capture, and reporting classified findings against each path's Oracle without fixing code. Project specifics stay in the consuming repo's `.agents/browser-walk/` local config, with a promoted docs page.
+
+- [`0f2628a`](https://github.com/mattpocock/skills/commit/0f2628aae712e46c9c94f0e88cca8aafe497c1b2) Thanks [@nickchomey](https://github.com/nickchomey)! - Add `jujutsu`: a model-invoked skill for driving Jujutsu instead of git (revision selection, splits, evidence-preserving merges, bookmarks, recovery, workspace and Git worktree interop), with a promoted docs page.
+
+- [`08c3ac3`](https://github.com/mattpocock/skills/commit/08c3ac3e656cd1f59b8d3feff08a35dd431781b2) Thanks [@nickchomey](https://github.com/nickchomey)! - `implement` is now model-invoked and follows the project's own agent instructions instead of a fixed suite and git branch. It leaves independent review to the supervising session and ends with `retro`, whose output becomes the process-notes section of the report. `retro` is model-invoked, formats each candidate as category, evidence and proposed change, and can run from the live session when its log is unreadable. `code-review` is VCS-neutral, accepts a jj change ID as the fixed point, reads the repo's agent instructions and process docs as standards sources, and can run per landing. `implement-spec` uses the repo's isolation mechanism, has each implementer call `implement`, and has the supervisor review each landing before merge. The router and READMEs follow the new flow.
+
+### Patch Changes
+
+- [#1363](https://github.com/mattpocock/skills/pull/1363) [`5ae4816`](https://github.com/mattpocock/skills/commit/5ae481693d13b37d4d2c2c92d0b66d299c93e695) Thanks [@mattpocock](https://github.com/mattpocock)! - `chief-of-staff` now looks for a shared wiki before starting its own. It also runs `retro` on about one in five of its subagents' sessions, the ones where something went wrong first, and acts on the findings itself, and runs `to-spec`, `to-tickets` and `implement-spec` for large chunks of work, reading each skill by relative path so they can stay user-invoked.
+
+- [#1342](https://github.com/mattpocock/skills/pull/1342) [`a496f55`](https://github.com/mattpocock/skills/commit/a496f5513d4a4cf889bc48e189e579f4b0bdf6aa) Thanks [@mattpocock](https://github.com/mattpocock)! - `implement-spec` now uses a fresh implementer subagent for each ticket and for the code-review fixes, instead of reusing an earlier implementer.
+
+- [#1453](https://github.com/mattpocock/skills/pull/1453) [`9201b96`](https://github.com/mattpocock/skills/commit/9201b96da4af2d663faa13bef984095bb69059b1) Thanks [@mattpocock](https://github.com/mattpocock)! - `software-factory` now installs with `npx skills add`: its description is quoted, so strict YAML parsers no longer read the colon in it as a nested mapping and skip the skill.
+
+- [#1316](https://github.com/mattpocock/skills/pull/1316) [`4ae2317`](https://github.com/mattpocock/skills/commit/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d) Thanks [@mattpocock](https://github.com/mattpocock)! - Add `software-factory`, an in-progress user-invoked reference skill: a glossary for designing a software factory (tasks, runs, runners, triggers, and the services they plug into), example tasks grouped by the problem they solve, surveys of the products that fill each slot (ticket trackers, git hosts, runners, observability platforms), and the questions that finish a design. Call it alongside a grilling session.
+
+- [`9a55261`](https://github.com/mattpocock/skills/commit/9a55261db105c6727728964fad572b644bfb3319) Thanks [@nickchomey](https://github.com/nickchomey)! - `to-tickets` local template now emits the grammars Wayfinder manager parses: plain `Type:`/`Status:`/`Epic:`/`Blocked by:` plus a `Map:` link-back for wayfinding map efforts, and bold `**Spec:**`/`**Blocked by:**`/`**Status:**` for spec/build efforts.
+
+- [`192d577`](https://github.com/mattpocock/skills/commit/192d57728580b06d54aa5d1bc34e6f6591cb4725) Thanks [@nickchomey](https://github.com/nickchomey)! - `to-tickets` spec template now states the three bold header lines must be exactly `**Spec:**`/`**Blocked by:**`/`**Status:**` in order with no other `**Key:**` lines between them, and cross-references go below `**Status:**` or under a `##` heading.
+
+- [`9fe2738`](https://github.com/mattpocock/skills/commit/9fe27382b6a5ea64e9b1c088027127e219e6d66b) Thanks [@nickchomey](https://github.com/nickchomey)! - `handoff` saves to the project's handoff-notes location when it has one, and falls back to the OS temporary directory. `diagnosing-bugs` names jj bisect alongside git bisect and allows a revision description in the final checklist. `tdd` moves refactoring to after green and before the implementer reports, leaving the independent review as a separate pass.
+
+- [`b4e90ee`](https://github.com/mattpocock/skills/commit/b4e90ee4bbf1eadf901463f432ee92d3bc4f4920) Thanks [@nickchomey](https://github.com/nickchomey)! - `wayfinder` now describes each epic with a paragraph instead of a label, and keeps two tables in the map: every ticket by number with its epic, type and state, and the same tickets grouped under their epics, split into open, parked and resolved. It states the order of work once so an epic's position has a reason, records the calls made when charting runs without an interview, moves a resolved ticket to `issues/resolved/` with every link repointed, and parks a HITL ticket whose questions go unanswered instead of answering for the human. A worked example ships beside the skill, and the local-markdown tracker template gains the resolved folder and the matching table conventions.
+
 ## 1.3.2
 
 ### Patch Changes
